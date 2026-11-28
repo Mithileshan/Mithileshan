@@ -49,8 +49,6 @@ Python · Dockerfile · TypeScript · JavaScript · HTML · CSS · Shell
 
 <!-- stack:end -->
 
-Activity, commits, and repository language logos refresh every six hours from public GitHub data. The table shows my latest commits on default branches of repositories I own. [Refresh workflow](https://github.com/Mithileshan/Mithileshan/actions/workflows/refresh-profile.yml)
-
 ## About and contact
 
 M.S. in Computer Science, Indiana University Bloomington.
