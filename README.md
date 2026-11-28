@@ -1,14 +1,10 @@
-# Mithileshan Muralidharan
+<p>
+  <img src="assets/profile-header.svg" alt="Mithileshan Muralidharan — Applied AI Engineer. Agents, RAG, and ML systems." width="900">
+</p>
 
-**Applied AI Engineer · AI × ML × Systems**
+## What I'm building
 
-I build agentic workflows, retrieval-augmented applications, and machine learning services. I focus on how these systems behave in practice, from evidence and evaluation to APIs and deployment.
-
-## About me
-
-M.S. in Computer Science, Indiana University Bloomington. My engineering interests include tool-using agents, grounded document question answering, and the backend systems that make their behavior observable and testable.
-
-## Featured projects
+I build AI applications that retrieve evidence, use tools, and expose their results through testable APIs.
 
 - **[DocuMind](https://github.com/Mithileshan/DocuMind)** — Answers questions with document citations, abstains when evidence is insufficient, and surfaces conflicting policies. *Python · FastAPI · Streamlit · ChromaDB · Gemini*
 - **[AgentFlow](https://github.com/Mithileshan/AgentFlow)** — Plans and executes allowlisted tool workflows with typed inputs and step-by-step traces. *Python · FastAPI · Pydantic · Gemini*
@@ -23,7 +19,9 @@ M.S. in Computer Science, Indiana University Bloomington. My engineering interes
 - **Transformer evaluation.** TicketTriage's MiniLM model reached 70.62% accuracy and 0.5778 macro F1 on 657 held-out tickets. Its unweighted TF-IDF baseline reached 60.27% accuracy and 0.4189 macro F1. [Evaluation checkpoint](https://github.com/Mithileshan/TicketTriage#verified-classification-checkpoint)
 - **Tool execution.** AgentFlow passed 11 offline regression tests and completed a five-step live smoke workflow across three tool types. [Verification](https://github.com/Mithileshan/AgentFlow)
 
-## Technical skills
+<details>
+<summary>Technical skills</summary>
+
 
 - **Programming languages** — Python, TypeScript, JavaScript, SQL
 - **AI and machine learning** — scikit-learn, PyTorch, Hugging Face Transformers, model evaluation
@@ -32,15 +30,19 @@ M.S. in Computer Science, Indiana University Bloomington. My engineering interes
 - **Databases** — PostgreSQL, MongoDB, Redis, ChromaDB
 - **Cloud and DevOps** — Docker, GitHub Actions, GitHub Pages
 
+</details>
+
 ## Recently shipped
 
 - [DocuMind's policy ambiguity handling](https://github.com/Mithileshan/DocuMind/blob/main/docs/GEMINI_RELEASE.md) surfaces competing evidence when policy precedence is unclear.
 - [AgentPulse's event inspector](https://github.com/Mithileshan/AgentPulse#run-locally) supports offline simulations, trace exports, and a tool-failure demo.
 
-## GitHub activity
+## Activity
 
 [Contribution history](https://github.com/Mithileshan#contribution-activity) · [Public repositories](https://github.com/Mithileshan?tab=repositories)
 
-## Connect with me
+## About and contact
+
+M.S. in Computer Science, Indiana University Bloomington.
 
 [LinkedIn](https://www.linkedin.com/in/mithileshan-muralidharan/) · [Portfolio and contact](https://mithileshan.github.io/)
