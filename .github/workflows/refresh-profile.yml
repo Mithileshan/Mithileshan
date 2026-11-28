@@ -1,0 +1,27 @@
+name: Refresh profile
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Refresh activity, commits, and stack
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/refresh-profile.py
+      - name: Publish changed profile data
+        run: |
+          git add README.md assets/contribution-calendar.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(profile): refresh public GitHub activity'
+          git push
