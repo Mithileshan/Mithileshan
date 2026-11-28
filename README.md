@@ -31,23 +31,25 @@ I build AI applications that retrieve evidence, use tools, and expose their resu
 
 <!-- recent-commits:end -->
 
+
 ## Stack
 
 <!-- stack:start -->
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="37" height="37" alt="Python" title="Python · 19 public repositories">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="37" height="37" alt="Dockerfile" title="Dockerfile · 11 public repositories">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="37" height="37" alt="TypeScript" title="TypeScript · 8 public repositories">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="37" height="37" alt="JavaScript" title="JavaScript · 8 public repositories">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="37" height="37" alt="HTML" title="HTML · 6 public repositories">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="37" height="37" alt="CSS" title="CSS · 5 public repositories">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bash/bash-original.svg" width="37" height="37" alt="Shell" title="Shell · 3 public repositories">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="37" height="37" alt="Python" title="Python">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pytorch/pytorch-original.svg" width="37" height="37" alt="PyTorch" title="PyTorch">
+  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="37" height="37" alt="Hugging Face" title="Hugging Face">
+  <img src="https://cdn.simpleicons.org/langchain/1CBAA8" width="37" height="37" alt="LangChain" title="LangChain">
+  <img src="https://cdn.simpleicons.org/langgraph/1CBAA8" width="37" height="37" alt="LangGraph" title="LangGraph">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" width="37" height="37" alt="FastAPI" title="FastAPI">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="37" height="37" alt="Docker" title="Docker">
 </p>
 
-Python · Dockerfile · TypeScript · JavaScript · HTML · CSS · Shell
+Python · PyTorch · Hugging Face · LangChain · LangGraph · FastAPI · Docker
 
 <!-- stack:end -->
+
 
 ## About and contact
 
