@@ -10,14 +10,12 @@ M.S. in Computer Science, Indiana University Bloomington. My engineering interes
 
 ## Featured projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [DocuMind](https://github.com/Mithileshan/DocuMind) | Answers questions with document citations, abstains when evidence is insufficient, and surfaces conflicting policies. | Python · FastAPI · Streamlit · ChromaDB · Gemini |
-| [AgentFlow](https://github.com/Mithileshan/AgentFlow) | Plans and executes allowlisted tool workflows with typed inputs and step-by-step traces. | Python · FastAPI · Pydantic · Gemini |
-| [TicketTriage](https://github.com/Mithileshan/TicketTriage) | Routes IT support tickets and compares a fine-tuned transformer with a lexical baseline. | Python · Transformers · scikit-learn · Flask |
-| [AgentPulse](https://github.com/Mithileshan/AgentPulse) | Streams typed AG-UI events and lets users inspect tool results and state updates in a dashboard. | React · TypeScript · FastAPI · LangGraph · SSE |
-| [Multi-Agent Planner](https://github.com/Mithileshan/multi-agent-planner) | Provides a planning interface with streaming run updates and a local model integration. The frontend production build and page were verified. | Next.js · TypeScript · FastAPI · PostgreSQL |
-| [VeriDoc](https://github.com/Mithileshan/veridoc) | Implements a document-verification scoring function, capture SDK, and asynchronous pipeline. Six local scoring checks passed on synthetic inputs. | FastAPI · React · Celery · Redis · MongoDB |
+- **[DocuMind](https://github.com/Mithileshan/DocuMind)** — Answers questions with document citations, abstains when evidence is insufficient, and surfaces conflicting policies. *Python · FastAPI · Streamlit · ChromaDB · Gemini*
+- **[AgentFlow](https://github.com/Mithileshan/AgentFlow)** — Plans and executes allowlisted tool workflows with typed inputs and step-by-step traces. *Python · FastAPI · Pydantic · Gemini*
+- **[TicketTriage](https://github.com/Mithileshan/TicketTriage)** — Routes IT support tickets and compares a fine-tuned transformer with a lexical baseline. *Python · Transformers · scikit-learn · Flask*
+- **[AgentPulse](https://github.com/Mithileshan/AgentPulse)** — Streams typed AG-UI events and lets users inspect tool results and state updates in a dashboard. *React · TypeScript · FastAPI · LangGraph · SSE*
+- **[Multi-Agent Planner](https://github.com/Mithileshan/multi-agent-planner)** — Provides a planning interface with streaming run updates and a local model integration. The frontend production build and page were verified. *Next.js · TypeScript · FastAPI · PostgreSQL*
+- **[VeriDoc](https://github.com/Mithileshan/veridoc)** — Implements a document-verification scoring function, capture SDK, and asynchronous pipeline. Six local scoring checks passed on synthetic inputs. *FastAPI · React · Celery · Redis · MongoDB*
 
 ## Engineering highlights
 
@@ -27,14 +25,12 @@ M.S. in Computer Science, Indiana University Bloomington. My engineering interes
 
 ## Technical skills
 
-| Area | Tools |
-| --- | --- |
-| Programming languages | Python, TypeScript, JavaScript, SQL |
-| AI and machine learning | scikit-learn, PyTorch, Hugging Face Transformers, model evaluation |
-| Generative AI and agents | RAG, LangGraph, Gemini, AG-UI, structured tool calling |
-| Backend engineering | FastAPI, Flask, Pydantic, REST, Server-Sent Events, Celery |
-| Databases | PostgreSQL, MongoDB, Redis, ChromaDB |
-| Cloud and DevOps | Docker, GitHub Actions, GitHub Pages |
+- **Programming languages** — Python, TypeScript, JavaScript, SQL
+- **AI and machine learning** — scikit-learn, PyTorch, Hugging Face Transformers, model evaluation
+- **Generative AI and agents** — RAG, LangGraph, Gemini, AG-UI, structured tool calling
+- **Backend engineering** — FastAPI, Flask, Pydantic, REST, Server-Sent Events, Celery
+- **Databases** — PostgreSQL, MongoDB, Redis, ChromaDB
+- **Cloud and DevOps** — Docker, GitHub Actions, GitHub Pages
 
 ## Recently shipped
 
