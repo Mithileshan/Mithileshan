@@ -22,12 +22,12 @@ I build AI applications that retrieve evidence, use tools, and expose their resu
 
 | Project | Commit | Date (UTC) |
 | --- | --- | --- |
-| [c2-beaconing-detection](https://github.com/Mithileshan/c2-beaconing-detection) | [docs: verify offline connection timing analysis](https://github.com/Mithileshan/c2-beaconing-detection/commit/1b6fd61b66e8d752089a1a3dc3a0f64d127c88aa) | 2026-11-28 |
-| [soc-investigation-lab](https://github.com/Mithileshan/soc-investigation-lab) | [docs: organize defensive SOC timeline walkthrough](https://github.com/Mithileshan/soc-investigation-lab/commit/0a6dec58bdf4066f868e97ab3d0d43f936d40bcb) | 2026-11-28 |
-| [web-attack-detection](https://github.com/Mithileshan/web-attack-detection) | [docs: verify defensive anomaly scoring offline](https://github.com/Mithileshan/web-attack-detection/commit/76a3a012214607c9d4df16e657d5b1184d37ede2) | 2026-11-28 |
-| [veridoc](https://github.com/Mithileshan/veridoc) | [fix: verify local scoring and document service setup](https://github.com/Mithileshan/veridoc/commit/9fd724d106051b339c03ef91f49e3651b02f1c48) | 2026-11-28 |
-| [multi-agent-planner](https://github.com/Mithileshan/multi-agent-planner) | [fix: verify planner frontend and document setup](https://github.com/Mithileshan/multi-agent-planner/commit/688b5d7d27f69a204886154264a4cb10467df6ae) | 2026-11-28 |
-| [AgentPulse](https://github.com/Mithileshan/AgentPulse) | [feat: publish AgentPulse AG-UI dashboard](https://github.com/Mithileshan/AgentPulse/commit/945275ba2ac4712919db7a41d0d8c714dd542040) | 2026-11-28 |
+| [DevTracker](https://github.com/Mithileshan/DevTracker) | [docs: verify workspace builds and streamline setup](https://github.com/Mithileshan/DevTracker/commit/10ad7703db3eeea37b71c0e1b03f427d48789668) | 2026-11-28 |
+| [chatterbox-realtime-chat](https://github.com/Mithileshan/chatterbox-realtime-chat) | [fix: make Redis optional and verify room chat](https://github.com/Mithileshan/chatterbox-realtime-chat/commit/a7625ae04fefe0f72775795203b8bcf9ed35c1fd) | 2026-11-28 |
+| [URLY-URL-Shortener-Analytics](https://github.com/Mithileshan/URLY-URL-Shortener-Analytics) | [docs: distinguish verified builds from URL service runtime](https://github.com/Mithileshan/URLY-URL-Shortener-Analytics/commit/dbccb2cb4730cbd6a912394239e46e72a93890dd) | 2026-11-28 |
+| [streampulse-kafka-clickstream](https://github.com/Mithileshan/streampulse-kafka-clickstream) | [fix: lock analytics dependencies and verify TypeScript build](https://github.com/Mithileshan/streampulse-kafka-clickstream/commit/a1ec461563791524111647588d1f319491354a44) | 2026-11-28 |
+| [movie-ticket-booking-platform](https://github.com/Mithileshan/movie-ticket-booking-platform) | [docs: organize movie booking setup and preview](https://github.com/Mithileshan/movie-ticket-booking-platform/commit/2f3b5f6e7feb90928ac1e16ae597320cf78c87fc) | 2026-11-28 |
+| [csv-to-postgres-etl-pipeline](https://github.com/Mithileshan/csv-to-postgres-etl-pipeline) | [fix: make CSV ETL setup and validation reproducible](https://github.com/Mithileshan/csv-to-postgres-etl-pipeline/commit/60f6d1468c59bd7ed4533c72325297f86b5b6f0a) | 2026-11-28 |
 
 <!-- recent-commits:end -->
 
@@ -37,16 +37,16 @@ I build AI applications that retrieve evidence, use tools, and expose their resu
 <!-- stack:start -->
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="37" height="37" alt="Python" title="Python">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pytorch/pytorch-original.svg" width="37" height="37" alt="PyTorch" title="PyTorch">
-  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="37" height="37" alt="Hugging Face" title="Hugging Face">
-  <img src="https://cdn.simpleicons.org/langchain/1CBAA8" width="37" height="37" alt="LangChain" title="LangChain">
-  <img src="https://cdn.simpleicons.org/langgraph/1CBAA8" width="37" height="37" alt="LangGraph" title="LangGraph">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" width="37" height="37" alt="FastAPI" title="FastAPI">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="37" height="37" alt="Docker" title="Docker">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="37" height="37" alt="Python" title="Python · 19 public repositories">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="37" height="37" alt="Dockerfile" title="Dockerfile · 11 public repositories">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="37" height="37" alt="TypeScript" title="TypeScript · 8 public repositories">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="37" height="37" alt="JavaScript" title="JavaScript · 8 public repositories">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="37" height="37" alt="HTML" title="HTML · 6 public repositories">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="37" height="37" alt="CSS" title="CSS · 5 public repositories">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bash/bash-original.svg" width="37" height="37" alt="Shell" title="Shell · 3 public repositories">
 </p>
 
-Python · PyTorch · Hugging Face · LangChain · LangGraph · FastAPI · Docker
+Python · Dockerfile · TypeScript · JavaScript · HTML · CSS · Shell
 
 <!-- stack:end -->
 
