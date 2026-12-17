@@ -22,12 +22,12 @@ I build AI applications that retrieve evidence, use tools, and expose their resu
 
 | Project | Commit | Date (UTC) |
 | --- | --- | --- |
-| [DevTracker](https://github.com/Mithileshan/DevTracker) | [docs: verify workspace builds and streamline setup](https://github.com/Mithileshan/DevTracker/commit/10ad7703db3eeea37b71c0e1b03f427d48789668) | 2026-11-28 |
-| [chatterbox-realtime-chat](https://github.com/Mithileshan/chatterbox-realtime-chat) | [fix: make Redis optional and verify room chat](https://github.com/Mithileshan/chatterbox-realtime-chat/commit/a7625ae04fefe0f72775795203b8bcf9ed35c1fd) | 2026-11-28 |
-| [URLY-URL-Shortener-Analytics](https://github.com/Mithileshan/URLY-URL-Shortener-Analytics) | [docs: distinguish verified builds from URL service runtime](https://github.com/Mithileshan/URLY-URL-Shortener-Analytics/commit/dbccb2cb4730cbd6a912394239e46e72a93890dd) | 2026-11-28 |
-| [streampulse-kafka-clickstream](https://github.com/Mithileshan/streampulse-kafka-clickstream) | [fix: lock analytics dependencies and verify TypeScript build](https://github.com/Mithileshan/streampulse-kafka-clickstream/commit/a1ec461563791524111647588d1f319491354a44) | 2026-11-28 |
-| [movie-ticket-booking-platform](https://github.com/Mithileshan/movie-ticket-booking-platform) | [docs: organize movie booking setup and preview](https://github.com/Mithileshan/movie-ticket-booking-platform/commit/2f3b5f6e7feb90928ac1e16ae597320cf78c87fc) | 2026-11-28 |
-| [csv-to-postgres-etl-pipeline](https://github.com/Mithileshan/csv-to-postgres-etl-pipeline) | [fix: make CSV ETL setup and validation reproducible](https://github.com/Mithileshan/csv-to-postgres-etl-pipeline/commit/60f6d1468c59bd7ed4533c72325297f86b5b6f0a) | 2026-11-28 |
+| [DataGuard](https://github.com/Mithileshan/DataGuard) | [Document planned DataGuard architecture and features](https://github.com/Mithileshan/DataGuard/commit/7d7e2877d9157dcc2b5ef9c390583f95311f9974) | 2026-12-17 |
+| [WarehouseFlow](https://github.com/Mithileshan/WarehouseFlow) | [Document planned WarehouseFlow architecture and features](https://github.com/Mithileshan/WarehouseFlow/commit/5b6ec8c22e4b21ecea431fe2583a5c9fc2b97388) | 2026-12-17 |
+| [StreamLake](https://github.com/Mithileshan/StreamLake) | [Document planned StreamLake architecture and features](https://github.com/Mithileshan/StreamLake/commit/923ec003558879ce5b433515bae69ba61b776a7f) | 2026-12-17 |
+| [ReserveHub](https://github.com/Mithileshan/ReserveHub) | [Document planned ReserveHub architecture and features](https://github.com/Mithileshan/ReserveHub/commit/1ec9c3db9fdeb3580d528bb56c0cf7dd395370d6) | 2026-12-17 |
+| [OrderFlow](https://github.com/Mithileshan/OrderFlow) | [Document planned OrderFlow architecture and features](https://github.com/Mithileshan/OrderFlow/commit/cac891ca9736bb5d9e4b3bfda9394c47dfdbe53d) | 2026-12-17 |
+| [ClientConnect](https://github.com/Mithileshan/ClientConnect) | [Document planned ClientConnect architecture and features](https://github.com/Mithileshan/ClientConnect/commit/2ce47e1bd02570186c0d150307c531459fdf6023) | 2026-12-17 |
 
 <!-- recent-commits:end -->
 
