@@ -38,7 +38,7 @@ I build AI applications that retrieve evidence, use tools, and expose their resu
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="37" height="37" alt="Python" title="Python · 20 public repositories">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="37" height="37" alt="Dockerfile" title="Dockerfile · 12 public repositories">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="37" height="37" alt="Dockerfile" title="Dockerfile · 13 public repositories">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="37" height="37" alt="TypeScript" title="TypeScript · 8 public repositories">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="37" height="37" alt="JavaScript" title="JavaScript · 8 public repositories">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="37" height="37" alt="HTML" title="HTML · 6 public repositories">
