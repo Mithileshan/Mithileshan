@@ -22,12 +22,12 @@ I build AI applications that retrieve evidence, use tools, and expose their resu
 
 | Project | Commit | Date (UTC) |
 | --- | --- | --- |
-| [ReserveHub](https://github.com/Mithileshan/ReserveHub) | [test: verify two-replica contention, cache recovery and administrative controls](https://github.com/Mithileshan/ReserveHub/commit/abcb35af407e9695ebe6755abef7ac917f1a3760) | 2026-12-19 |
-| [ReserveHub](https://github.com/Mithileshan/ReserveHub) | [feat: enforce cross-instance booking capacity with PostgreSQL locks, JWT and revisioned Redis reads](https://github.com/Mithileshan/ReserveHub/commit/4da6208babcf9ef529d00d8d2dccff6e956295f3) | 2026-12-19 |
-| [OrderFlow](https://github.com/Mithileshan/OrderFlow) | [docs: publish checkout, compensation and broker recovery evidence](https://github.com/Mithileshan/OrderFlow/commit/49fe7fcd23b6d9d74d08693bb9aa0bde8f544329) | 2026-12-19 |
-| [OrderFlow](https://github.com/Mithileshan/OrderFlow) | [fix: bound consumer rejoin delays and exercise failed compensation replay](https://github.com/Mithileshan/OrderFlow/commit/a8f7aebbb523ecd3addaf4314468860549a55e01) | 2026-12-19 |
-| [OrderFlow](https://github.com/Mithileshan/OrderFlow) | [fix: separate Kafka and HTTP error handlers and update scanned dependencies](https://github.com/Mithileshan/OrderFlow/commit/e17aef265844088041d98758e904e204503a7946) | 2026-12-19 |
-| [OrderFlow](https://github.com/Mithileshan/OrderFlow) | [fix: resolve data access and publisher through transactional Spring proxies](https://github.com/Mithileshan/OrderFlow/commit/475e0bb190c5de268f6de3efed214a7f17dc0939) | 2026-12-19 |
+| [EvalBench](https://github.com/Mithileshan/EvalBench) | [fix: count suppressed Langfuse export failures](https://github.com/Mithileshan/EvalBench/commit/9f6b1dd74e496235742e7e4d078ab8f38a2899ea) | 2026-12-19 |
+| [EvalBench](https://github.com/Mithileshan/EvalBench) | [feat: evaluate with native Ollama structured output and test streamed arguments](https://github.com/Mithileshan/EvalBench/commit/d09f5782e57626530d2b33ff0b6cbafcac8175e4) | 2026-12-19 |
+| [OrderFlow](https://github.com/Mithileshan/OrderFlow) | [fix: retain patched Kafka compression libraries after BOM migration](https://github.com/Mithileshan/OrderFlow/commit/ec0844d2b5c2dd103724ad74b58beabd055870e2) | 2026-12-19 |
+| [ReserveHub](https://github.com/Mithileshan/ReserveHub) | [test: race PostgreSQL updates and verify cancellation on patched Spring stack](https://github.com/Mithileshan/ReserveHub/commit/d335a35cafce762ff2c2e8d7584368c2690d73ce) | 2026-12-19 |
+| [OrderFlow](https://github.com/Mithileshan/OrderFlow) | [build: migrate Kafka and MVC to Boot 4.1.4 and scan deployed image](https://github.com/Mithileshan/OrderFlow/commit/06c51e0edf56fcf7d71ee611cf5bf36714ad9e11) | 2026-12-19 |
+| [ClientConnect](https://github.com/Mithileshan/ClientConnect) | [fix: quarantine exhausted webhook retries and verify upstream access independently](https://github.com/Mithileshan/ClientConnect/commit/f6b97c431bd81152e3dd776104a7c7264689de21) | 2026-12-19 |
 
 <!-- recent-commits:end -->
 
