@@ -22,12 +22,12 @@ I build AI applications that retrieve evidence, use tools, and expose their resu
 
 | Project | Commit | Date (UTC) |
 | --- | --- | --- |
-| [EvalBench](https://github.com/Mithileshan/EvalBench) | [fix: count suppressed Langfuse export failures](https://github.com/Mithileshan/EvalBench/commit/9f6b1dd74e496235742e7e4d078ab8f38a2899ea) | 2026-12-19 |
-| [EvalBench](https://github.com/Mithileshan/EvalBench) | [feat: evaluate with native Ollama structured output and test streamed arguments](https://github.com/Mithileshan/EvalBench/commit/d09f5782e57626530d2b33ff0b6cbafcac8175e4) | 2026-12-19 |
-| [OrderFlow](https://github.com/Mithileshan/OrderFlow) | [fix: retain patched Kafka compression libraries after BOM migration](https://github.com/Mithileshan/OrderFlow/commit/ec0844d2b5c2dd103724ad74b58beabd055870e2) | 2026-12-19 |
-| [ReserveHub](https://github.com/Mithileshan/ReserveHub) | [test: race PostgreSQL updates and verify cancellation on patched Spring stack](https://github.com/Mithileshan/ReserveHub/commit/d335a35cafce762ff2c2e8d7584368c2690d73ce) | 2026-12-19 |
-| [OrderFlow](https://github.com/Mithileshan/OrderFlow) | [build: migrate Kafka and MVC to Boot 4.1.4 and scan deployed image](https://github.com/Mithileshan/OrderFlow/commit/06c51e0edf56fcf7d71ee611cf5bf36714ad9e11) | 2026-12-19 |
-| [ClientConnect](https://github.com/Mithileshan/ClientConnect) | [fix: quarantine exhausted webhook retries and verify upstream access independently](https://github.com/Mithileshan/ClientConnect/commit/f6b97c431bd81152e3dd776104a7c7264689de21) | 2026-12-19 |
+| [StreamLake](https://github.com/Mithileshan/StreamLake) | [docs: commit final 11-check acceptance and benchmark evidence for final code commit](https://github.com/Mithileshan/StreamLake/commit/a16dce83dcc39342aff9009e5bbd92dc6c417bf2) | 2026-12-20 |
+| [StreamLake](https://github.com/Mithileshan/StreamLake) | [fix: move failure injection after stats write and cap Kafka offsets on reader](https://github.com/Mithileshan/StreamLake/commit/a10899c2a296a6e2a86ca3bc4b719455b278cb34) | 2026-12-20 |
+| [ClientConnect](https://github.com/Mithileshan/ClientConnect) | [docs: commit final HEAD benchmark evidence and timing table](https://github.com/Mithileshan/ClientConnect/commit/2de98f0a08c4ee764ced8e78d19dfc38c1c28441) | 2026-12-20 |
+| [DataGuard](https://github.com/Mithileshan/DataGuard) | [docs: commit final DataGuard benchmark, acceptance evidence and concurrency notes](https://github.com/Mithileshan/DataGuard/commit/79750ae14781aaefb18d9e062ff569036f22fea8) | 2026-12-20 |
+| [OrderFlow](https://github.com/Mithileshan/OrderFlow) | [style: apply spotless formatting to order lookup](https://github.com/Mithileshan/OrderFlow/commit/3de03964eaac9502bb35f5b594258b33693d3b97) | 2026-12-20 |
+| [ClientConnect](https://github.com/Mithileshan/ClientConnect) | [style: format sync context return block](https://github.com/Mithileshan/ClientConnect/commit/dc55bcb02223930f54300b92f0cbc2c1d4bb1970) | 2026-12-20 |
 
 <!-- recent-commits:end -->
 
@@ -37,16 +37,16 @@ I build AI applications that retrieve evidence, use tools, and expose their resu
 <!-- stack:start -->
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="37" height="37" alt="Python" title="Python · 23 public repositories">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="37" height="37" alt="Dockerfile" title="Dockerfile · 16 public repositories">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="37" height="37" alt="Python" title="Python · 26 public repositories">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="37" height="37" alt="Dockerfile" title="Dockerfile · 19 public repositories">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="37" height="37" alt="HTML" title="HTML · 9 public repositories">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="37" height="37" alt="TypeScript" title="TypeScript · 8 public repositories">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="37" height="37" alt="JavaScript" title="JavaScript · 8 public repositories">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bash/bash-original.svg" width="37" height="37" alt="Shell" title="Shell · 5 public repositories">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="37" height="37" alt="CSS" title="CSS · 5 public repositories">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="37" height="37" alt="Java" title="Java · 3 public repositories">
 </p>
 
-Python · Dockerfile · HTML · TypeScript · JavaScript · CSS · Java
+Python · Dockerfile · HTML · TypeScript · JavaScript · Shell · CSS
 
 <!-- stack:end -->
 
